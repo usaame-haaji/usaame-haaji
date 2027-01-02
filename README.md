@@ -5,7 +5,7 @@
   I build websites and tools for legal work in Somalia.
 </p>
 
-<p align="center"><a href="https://galmaal-xafiis.usaamehaji10.workers.dev/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/galmaal.svg" width="52" alt="Galmaal"></a> <a href="https://garaadplay.usaamehaji10.workers.dev/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/garaad-play.svg" width="52" alt="Garaad Play"></a> <a href="https://usaamehaaji.pages.dev/erey-sharci/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/erey-sharci.svg" width="52" alt="Erey Sharci"></a> <a href="https://usaamehaaji.pages.dev/hi-message/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/hi-message.svg" width="52" alt="HiMessage"></a> <a href="https://usaamehaaji.pages.dev/somali-tech-night/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/somali-tech-night.svg" width="52" alt="Somali Tech Night"></a></p>
+<p align="center"><a href="https://galmaal-xafiis.usaamehaji10.workers.dev/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/galmaal.svg" width="52" alt="Galmaal"></a> <a href="https://garaadplay.usaamehaji10.workers.dev/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/garaad-play.svg" width="52" alt="Garaad Play"></a> <a href="https://usaamehaaji.pages.dev/garaad-bot/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/garaad-bot.webp" width="52" alt="Garaad Bot"></a> <a href="https://usaamehaaji.pages.dev/hi-message/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/hi-message.svg" width="52" alt="HiMessage"></a> <a href="https://usaamehaaji.pages.dev/somali-tech-night/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/somali-tech-night.svg" width="52" alt="Somali Tech Night"></a></p>
 
 <p align="center">
   <a href="https://usaamehaaji.pages.dev/"><b>Website</b></a> &nbsp;
@@ -27,12 +27,12 @@ The website where a law firm registers a client, writes the case and the fee, an
     <td width="33%" valign="top">
       <a href="https://garaadplay.usaamehaji10.workers.dev/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/projects/garaad.webp" alt="Garaad Play on a computer and a phone"></a>
       <h3><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/garaad-play.svg" width="24" alt=""> <a href="https://garaadplay.usaamehaji10.workers.dev/">Garaad Play</a></h3>
-      Seventeen party games, in English and Somali<br><a href="https://github.com/usaame-haaji/garaad-play">Code</a> and <a href="https://usaamehaaji.pages.dev/garaad-bot/">Garaad Bot</a> for Discord
+      Seventeen party games, in English and Somali<br><a href="https://github.com/usaame-haaji/garaad-play">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://usaamehaaji.pages.dev/erey-sharci/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/projects/erey-sharci.webp" alt="Erey Sharci on a computer and a phone"></a>
-      <h3><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/erey-sharci.svg" width="24" alt=""> <a href="https://usaamehaaji.pages.dev/erey-sharci/">Erey Sharci</a></h3>
-      Legal words, taught with flashcards<br><a href="https://github.com/usaame-haaji/erey-sharci">Code</a>
+      <a href="https://usaamehaaji.pages.dev/garaad-bot/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/projects/garaad-bot.webp" alt="Garaad Bot's picture on Discord: a head with a glowing brain"></a>
+      <h3><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/icons/garaad-bot.webp" width="24" alt=""> <a href="https://usaamehaaji.pages.dev/garaad-bot/">Garaad Bot</a></h3>
+      A Somali quiz bot for Discord<br><a href="https://github.com/usaame-haaji/garaad-bot">Code</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://usaamehaaji.pages.dev/hi-message/"><img src="https://raw.githubusercontent.com/usaame-haaji/HTML-CSS-Portfolio/main/assets/projects/hi-message.webp" alt="HiMessage on a computer and a phone"></a>
